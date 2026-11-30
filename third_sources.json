@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-30T08:21:53+08:00",
+  "updated": "2026-11-30T21:49:04+08:00",
   "items": [
+    {
+      "id": "22890c966e3a82cc3533",
+      "province": "广东",
+      "title": "广东省2027年度选调优秀大学毕业生公告 发布日期：2026-11-30 点击数：50 作者：余晓宇",
+      "url": "https://jiuye.uestc.edu.cn/career/news/recruitment/g5ud7t0eunep",
+      "source": "电子科技大学就业网选调专栏（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-11-30T21:49:04+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
+    {
+      "id": "829665a7d7e0cb4288dd",
+      "province": "广东",
+      "title": "广东省2027年度选调优秀大学毕业生公告",
+      "url": "https://job.sdu.edu.cn/info/1130/34090.htm",
+      "source": "山东大学学生就业创业指导中心选调公考（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-11-30T21:49:04+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
     {
       "id": "dbf098ab8a04ab344d7c",
       "province": "广东",
