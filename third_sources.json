@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-30T22:55:10+08:00",
+  "updated": "2026-12-01T13:49:33+08:00",
   "items": [
+    {
+      "id": "1cfd914e7b12f2922a12",
+      "province": "广东",
+      "title": "广东省2027年度选调优秀大学毕业生公告",
+      "url": "https://job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11409",
+      "source": "中国科学技术大学就业网选调生目录（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-12-01T13:49:33+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
     {
       "id": "22890c966e3a82cc3533",
       "province": "广东",
