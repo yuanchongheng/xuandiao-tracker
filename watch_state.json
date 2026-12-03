@@ -69,7 +69,9 @@
     "广西": [],
     "海南": [],
     "重庆": [],
-    "四川": [],
+    "四川": [
+      "https://www.scpta.com.cn/front"
+    ],
     "贵州": [],
     "云南": [
       "https://www.yn.gov.cn/index.html"

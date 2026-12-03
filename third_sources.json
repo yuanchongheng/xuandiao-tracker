@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-03T10:30:04+08:00",
+  "updated": "2026-12-03T11:27:48+08:00",
   "items": [
+    {
+      "id": "071e721d2ae1c73ba7dd",
+      "province": "西藏",
+      "title": "西藏自治区2027年度定向选调应届优秀大学毕业生公告",
+      "url": "https://job.hust.edu.cn/jcfw/2472988.htm",
+      "source": "华中科技大学就业网基层招聘目录（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-12-03T11:27:48+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
+    {
+      "id": "207d6eb897b2b5629e74",
+      "province": "西藏",
+      "title": "【选调生】西藏自治区2027年度定向选调应届优秀大学毕业生公告",
+      "url": "https://career.csu.edu.cn/news/view/aid/205387/tag/jcxm",
+      "source": "中南大学就业信息网选调公告入口（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-12-03T11:27:48+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
     {
       "id": "766c6d64c681414ca20e",
       "province": "西藏",

@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-03T10:30:04+08:00",
+  "updated": "2026-12-03T11:29:31+08:00",
   "candidates": [
+    {
+      "id": "7df9c8f44cb65ef6a593",
+      "province": "四川",
+      "title": "四川省人力资源和社会保障厅人事考试专栏",
+      "url": "https://www.scpta.com.cn/front",
+      "kind": "search",
+      "source": "Bing RSS（搜索线索，未经人工核验）",
+      "discovered": "2026-12-03T11:27:48+08:00",
+      "status": "pending",
+      "sourceTier": "government",
+      "sourceLabel": "政府官网",
+      "note": "未核验政府线索：请人工核对招录对象、公告原文、附件、具体报名时刻及岗位差异后再更新正式数据。"
+    },
     {
       "id": "51d652da292e9ac307f1",
       "province": "江苏",
