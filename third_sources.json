@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-02T10:43:41+08:00",
+  "updated": "2026-12-03T10:30:04+08:00",
   "items": [
+    {
+      "id": "766c6d64c681414ca20e",
+      "province": "西藏",
+      "title": "【选调25】西藏自治区2027年度定向选调应届优秀大学毕业生公告 发布日期：2026-12-03 点击数：10 作者：黄子旭",
+      "url": "https://jiuye.uestc.edu.cn/career/news/recruitment/g643yrrillvm",
+      "source": "电子科技大学就业网选调专栏（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-12-03T10:26:58+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
+    {
+      "id": "3127df0d8893b283ccf9",
+      "province": "西藏",
+      "title": "西藏自治区2027年度定向选调应届优秀大学毕业生公告",
+      "url": "https://job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11410",
+      "source": "中国科学技术大学就业网选调生目录（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-12-03T10:26:58+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
+    {
+      "id": "aaef0fa5edf758ff2aea",
+      "province": "西藏",
+      "title": "西藏自治区2027年度定向选调应届优秀大学毕业生公告",
+      "url": "https://job.sdu.edu.cn/info/1130/34092.htm",
+      "source": "山东大学学生就业创业指导中心选调公考（高校公告索引，仅供补充参考）",
+      "kind": "listing",
+      "discovered": "2026-12-03T10:26:58+08:00",
+      "sourceTier": "university_third",
+      "sourceLabel": "其他高校官方就业网 · 补充参考（未核实）",
+      "note": "其他高校发布的补充参考，仅确认搜索到该链接；尚未核实正文、附件、适用高校、报名及考试时间。不要套用其他学校的校内截止时间。"
+    },
     {
       "id": "1cfd914e7b12f2922a12",
       "province": "广东",
