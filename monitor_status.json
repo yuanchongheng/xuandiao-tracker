@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T12:23:58+08:00",
+  "checkedAt": "2026-12-04T12:58:43+08:00",
   "monitorsConfigured": 10,
   "monitorsSucceeded": 8,
   "provincesConfigured": 31,
@@ -7,7 +7,7 @@
   "thirdSearchesAttempted": 23,
   "thirdSearchesSucceeded": 23,
   "thirdLinksFound": 0,
-  "thirdIndexesSucceeded": 8,
+  "thirdIndexesSucceeded": 7,
   "thirdIndexesAttempted": 8,
   "thirdIndexLinksFound": 35,
   "thirdSchoolsConfigured": 17,
@@ -27,7 +27,8 @@
   "errors": [
     "湖南省人事考试机构2027选调公告: SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded with url: /rst/hnrsksw/c103127/c103096/202609/t20260918_3406773",
     "湖南人事考试网考试通知目录（仅政府官方索引）: SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded with url: /rst/hnrsksw/c103127/c103096/rskswlist.html (Caused b",
-    "甘肃组工网2027选调公告: ConnectTimeout: HTTPSConnectionPool(host='www.gszg.gov.cn', port=443): Max retries exceeded with url: /20260920/ed5b9eee0bf34865afa9f09d30c9d9a4/c.html (Cau；已启用备用来源，原定页面仍未成功检查"
+    "甘肃组工网2027选调公告: ConnectTimeout: HTTPSConnectionPool(host='www.gszg.gov.cn', port=443): Max retries exceeded with url: /20260920/ed5b9eee0bf34865afa9f09d30c9d9a4/c.html (Cau；已启用备用来源，原定页面仍未成功检查",
+    "第三来源目录 清华大学学生职业发展指导中心通知公告: HTTPSConnectionPool(host='career.tsinghua.edu.cn', port=443): Max retries exceeded with url: /tzgg.htm (Caused by NewConnectionError(\"HTTPSConnection(host='career.tsinghua.edu.cn',"
   ],
   "fallbacksUsed": 1,
   "fallbackDetails": [
@@ -103,19 +104,10 @@
   "jluAutoPublishedThisRun": 0,
   "jluAutoCoveredThisRun": 0,
   "jluTimingUpdatedThisRun": 0,
-  "jluTimingErrors": [
-    "湖北 湖北省面向吉林大学定向选调（选聘）2027届优秀大学毕业生: RuntimeError: JLU article could not be fetched on either approved host; jdjywpt.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max ",
-    "浙江 2027年度浙江省党政机关选调应届优秀大学毕业生（常规选调）: RuntimeError: JLU article could not be fetched on either approved host; jdjywpt.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max ",
-    "浙江 2027年度浙江省党政机关选调应届优秀大学毕业生（定向紧缺专业选调）: RuntimeError: JLU article could not be fetched on either approved host; jdjywpt.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max ",
-    "江西 江西省2027年度面向吉林大学选调应届优秀大学毕业生公告: RuntimeError: JLU article could not be fetched on either approved host; jdjywpt.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max ",
-    "辽宁 辽宁省2027年度选调应届优秀大学毕业生公告: RuntimeError: JLU article could not be fetched on either approved host; jdjyw.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjyw.jlu.edu.cn', port=443): Max retr",
-    "云南 云南省2027年面向吉林大学选调优秀毕业生公告: RuntimeError: JLU article could not be fetched on either approved host; jdjyw.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjyw.jlu.edu.cn', port=443): Max retr"
-  ],
+  "jluTimingErrors": [],
   "jluTimingBackfilledThisRun": 0,
   "jluTimingBackfillErrors": [
-    "湖北 湖北省面向吉林大学定向选调（选聘）2027届优秀大学毕业生: RuntimeError: https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=058c8c90ce8a4515869929f638739fee: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max retries exceede",
-    "浙江 2027年度浙江省党政机关选调应届优秀大学毕业生（定向紧缺专业选调）: RuntimeError: https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=4c42db5b4b914231b6670e1f461b00cd: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max retries exceede",
-    "辽宁 关于查询辽宁省2027年度定向选调应届优秀大学毕业生笔试成绩的通知: no timing parsed; https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=b3bf3d28fecc4f9f86bbe7adeaf8956e: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', "
+    "辽宁 关于查询辽宁省2027年度定向选调应届优秀大学毕业生笔试成绩的通知: no timing parsed; HTTP succeeded but no registration interval was recognized"
   ],
   "jluTimingFallbackUsed": [
     "黑龙江 黑龙江省2027年度定向选调应届优秀大学毕业生公告",
