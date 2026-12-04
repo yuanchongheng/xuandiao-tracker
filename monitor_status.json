@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T12:58:43+08:00",
+  "checkedAt": "2026-12-04T22:56:04+08:00",
   "monitorsConfigured": 10,
   "monitorsSucceeded": 8,
   "provincesConfigured": 31,
@@ -7,28 +7,26 @@
   "thirdSearchesAttempted": 23,
   "thirdSearchesSucceeded": 23,
   "thirdLinksFound": 0,
-  "thirdIndexesSucceeded": 7,
+  "thirdIndexesSucceeded": 8,
   "thirdIndexesAttempted": 8,
-  "thirdIndexLinksFound": 35,
+  "thirdIndexLinksFound": 33,
   "thirdSchoolsConfigured": 17,
   "thirdBatchCount": 4,
-  "thirdBatchActive": 1,
+  "thirdBatchActive": 4,
   "thirdHostsInThisRun": [
-    "jiuye.uestc.edu.cn",
-    "scc.pku.edu.cn",
-    "www.job.sjtu.edu.cn",
-    "job.hit.edu.cn",
-    "xsjy.whu.edu.cn"
+    "career.csu.edu.cn",
+    "career.fudan.edu.cn",
+    "job.sdu.edu.cn",
+    "job.lzu.edu.cn"
   ],
   "newCandidates": 0,
-  "supplementalNew": 0,
-  "supplementalTotal": 99,
+  "supplementalNew": 1,
+  "supplementalTotal": 100,
   "pendingCandidates": 2,
   "errors": [
     "湖南省人事考试机构2027选调公告: SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded with url: /rst/hnrsksw/c103127/c103096/202609/t20260918_3406773",
     "湖南人事考试网考试通知目录（仅政府官方索引）: SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded with url: /rst/hnrsksw/c103127/c103096/rskswlist.html (Caused b",
-    "甘肃组工网2027选调公告: ConnectTimeout: HTTPSConnectionPool(host='www.gszg.gov.cn', port=443): Max retries exceeded with url: /20260920/ed5b9eee0bf34865afa9f09d30c9d9a4/c.html (Cau；已启用备用来源，原定页面仍未成功检查",
-    "第三来源目录 清华大学学生职业发展指导中心通知公告: HTTPSConnectionPool(host='career.tsinghua.edu.cn', port=443): Max retries exceeded with url: /tzgg.htm (Caused by NewConnectionError(\"HTTPSConnection(host='career.tsinghua.edu.cn',"
+    "甘肃组工网2027选调公告: ConnectTimeout: HTTPSConnectionPool(host='www.gszg.gov.cn', port=443): Max retries exceeded with url: /20260920/ed5b9eee0bf34865afa9f09d30c9d9a4/c.html (Cau；已启用备用来源，原定页面仍未成功检查"
   ],
   "fallbacksUsed": 1,
   "fallbackDetails": [
