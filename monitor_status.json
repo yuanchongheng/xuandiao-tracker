@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T12:26:11+08:00",
+  "checkedAt": "2026-12-08T23:11:47+08:00",
   "monitorsConfigured": 10,
   "monitorsSucceeded": 8,
   "provincesConfigured": 31,
@@ -9,16 +9,15 @@
   "thirdLinksFound": 0,
   "thirdIndexesSucceeded": 8,
   "thirdIndexesAttempted": 8,
-  "thirdIndexLinksFound": 32,
+  "thirdIndexLinksFound": 31,
   "thirdSchoolsConfigured": 17,
   "thirdBatchCount": 4,
-  "thirdBatchActive": 1,
+  "thirdBatchActive": 4,
   "thirdHostsInThisRun": [
-    "jiuye.uestc.edu.cn",
-    "scc.pku.edu.cn",
-    "www.job.sjtu.edu.cn",
-    "job.hit.edu.cn",
-    "xsjy.whu.edu.cn"
+    "career.csu.edu.cn",
+    "career.fudan.edu.cn",
+    "job.sdu.edu.cn",
+    "job.lzu.edu.cn"
   ],
   "newCandidates": 0,
   "supplementalNew": 0,
@@ -103,10 +102,14 @@
   "jluAutoPublishedThisRun": 0,
   "jluAutoCoveredThisRun": 0,
   "jluTimingUpdatedThisRun": 0,
-  "jluTimingErrors": [],
+  "jluTimingErrors": [
+    "江西 江西省2027年度面向吉林大学选调应届优秀大学毕业生公告: RuntimeError: JLU article could not be fetched on either approved host; jdjywpt.jlu.edu.cn: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max "
+  ],
   "jluTimingBackfilledThisRun": 0,
   "jluTimingBackfillErrors": [
-    "辽宁 关于查询辽宁省2027年度定向选调应届优秀大学毕业生笔试成绩的通知: no timing parsed; HTTP succeeded but no registration interval was recognized"
+    "上海 上海市2027年度选调应届优秀大学毕业生: RuntimeError: https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=a4e2b5a3d3bd497bb276fe770accefc5: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max retries exceede",
+    "重庆 重庆市面向吉林大学定向选调 2027届急需紧缺专业应届优秀大学毕业生公告: RuntimeError: https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=8cec6f02aeb2456686a4865bc6c691dd: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', port=443): Max retries exceede",
+    "辽宁 关于查询辽宁省2027年度定向选调应届优秀大学毕业生笔试成绩的通知: no timing parsed; https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=b3bf3d28fecc4f9f86bbe7adeaf8956e: SSLError: HTTPSConnectionPool(host='jdjywpt.jlu.edu.cn', "
   ],
   "jluTimingFallbackUsed": [
     "黑龙江 黑龙江省2027年度定向选调应届优秀大学毕业生公告",
