@@ -1,6 +1,6 @@
 {
   "edition": "2027届",
-  "asOf": "2026-12-10T11:56:50+08:00",
+  "asOf": "2026-12-12T12:00:43+08:00",
   "notice": "来源优先政府官网，其次吉林大学就业网及可信高校官方就业网。其他高校已发布但吉林大学尚无对应批次公告时，保留全国总表记录，个人口径标记当前不可报；吉大发布对应批次公告后撤销因缺少本校公告产生的限制，仍须核实高校范围及其他资格。官方明确排除吉林大学的批次保持不可报。不得将其他高校校内时间作为吉林大学时间，未明确日期或时刻不作猜测。",
   "provinces": [
     "北京",
@@ -1019,6 +1019,32 @@
       "personalEligibility": "ineligible_no_jlu",
       "reviewedSource": true,
       "reviewedScope": false
+    },
+    {
+      "province": "陕西",
+      "title": "2027年度陕西省面向吉林大学招录选调生公告",
+      "type": "高校定向（省市职位、县乡职位）",
+      "count": "待核实（职位表附件）",
+      "published": "2026-12-11",
+      "start": "2027-01-04T08:00:00+08:00",
+      "end": "2027-01-13T18:00:00+08:00",
+      "exam": "",
+      "examEnd": "",
+      "examText": "2027年3月中旬在西安笔试，具体日期另行通知；行测、申论。",
+      "school": "吉林大学；省市职位面向符合条件的博士研究生，县乡职位面向博士、硕士及本科生。",
+      "eligibility": "2027届全日制本科及以上，2027年1月1日至7月31日取得毕业证和学位证；本科不超过25周岁、硕士28周岁、博士33周岁，参军经历可放宽两岁。党员、学生干部、校级以上奖励或参军经历为同等条件优先。具体岗位及其他条件以公告为准。",
+      "notes": "吉大校内截止待核实。须经学院党委及学校就业指导中心审核推荐；仅可报一个职位，报考本次选调不得报考陕西2027年度省考。准考证于笔试前一周打印，具体日期待通知。",
+      "source": "https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=ceb7a008bca947ce878eae5cb56ad28a",
+      "sourceName": "吉林大学就业网（陕西省委组织部办公室公告）",
+      "sourceType": "高校官方",
+      "sourceTier": "jlu_fallback",
+      "verified": "2026-12-12",
+      "personalEligibility": "eligible_jlu",
+      "jluScopeVerified": true,
+      "jluScopeEvidenceUrl": "https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=ceb7a008bca947ce878eae5cb56ad28a",
+      "jluScopeCheckedAt": "2026-12-12",
+      "reviewedSource": true,
+      "reviewedScope": true
     }
   ]
 }
