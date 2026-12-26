@@ -1,6 +1,6 @@
 {
   "edition": "2027届",
-  "asOf": "2026-12-23T11:56:22+08:00",
+  "asOf": "2026-12-26T12:03:05+08:00",
   "notice": "来源优先政府官网，其次吉林大学就业网及可信高校官方就业网。其他高校已发布但吉林大学尚无对应批次公告时，保留全国总表记录，个人口径标记当前不可报；吉大发布对应批次公告后撤销因缺少本校公告产生的限制，仍须核实高校范围及其他资格。官方明确排除吉林大学的批次保持不可报。不得将其他高校校内时间作为吉林大学时间，未明确日期或时刻不作猜测。",
   "provinces": [
     "北京",
@@ -1101,6 +1101,33 @@
           "label": "盖章报名登记表上传截止（非吉大校内截止）",
           "at": "2026-12-25T18:00:00+08:00"
         }
+      ]
+    },
+    {
+      "province": "辽宁",
+      "title": "辽宁省2027年度选调应届优秀大学毕业生公告（12月批次）",
+      "type": "选调公告（12月批次）",
+      "count": "待核实（岗位类型及选调计划附件）",
+      "published": "2026-12-23",
+      "start": "2026-12-23T10:00:00+08:00",
+      "end": "2027-01-15T17:00:00+08:00",
+      "exam": "",
+      "examEnd": "",
+      "examText": "具体笔试日期及安排待核实",
+      "school": "吉林大学已发布对应公告；有关高校名单及岗位适用范围待核实。",
+      "eligibility": "吉大已发布对应批次公告，不再适用缺少吉大公告的限制；高校名单、学历、党员及岗位具体要求待核实。每人限报一个岗位。",
+      "notes": "省委组织部12月23日落款，吉大12月24日09:50发布。报名系统：https://ln.bmpta.com/cg2027；推荐表经院系及学校就业部门审核盖章后自行上传，同时上传个人承诺书。吉大独立校内截止待核实。与10月dx2027定向批次独立。",
+      "source": "https://jdjyw.jlu.edu.cn/portal/xdsgz/article/details?id=6ebb30afe8c646c0bd2ec6200ba97b2a",
+      "sourceName": "吉林大学就业网（辽宁省委组织部公告）",
+      "sourceType": "高校官方",
+      "sourceTier": "jlu_fallback",
+      "verified": "2026-12-26",
+      "personalEligibility": "pending_school_scope",
+      "reviewedSource": true,
+      "reviewedScope": false,
+      "verificationMirrors": [
+        "https://www.fuxin.gov.cn/content/2026/1122643.html",
+        "https://jdjywpt.jlu.edu.cn/portal/xdsgz/article/details?id=6ebb30afe8c646c0bd2ec6200ba97b2a"
       ]
     }
   ]
